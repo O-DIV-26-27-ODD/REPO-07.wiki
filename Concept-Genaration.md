@@ -21,3 +21,6 @@
 
 ## 4.7 CONCEPT 5
 <img width="1242" height="1600" alt="CONCEPT 5" src="https://github.com/user-attachments/assets/f28427e6-aea8-4663-8e72-e88066fe4788" />
+
+## 4.8 FUNCTIONAL ANALYSIS
+<img width="885" height="586" alt="Screenshot 2026-10-09 215813" src="https://github.com/user-attachments/assets/a7a63638-49a5-4285-aeba-9a01647cee93" />
