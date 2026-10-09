@@ -1,0 +1,7 @@
+**Problem Definition**
+
+Design a butterfly-shaped kinetic sculpture that creates an aesthetically appealing and engaging visual experience. The sculpture should flap its wings when a person is detected and provide an attractive appearance using suitable lighting. It should be user-friendly, visually appealing, and portable.
+
+Design a butterfly-shaped kinetic sculpture that creates an aesthetically appealing and engaging visual experience. The sculpture should flap its wings when a person is detected and provide an attractive appearance using suitable lighting. It should be user-friendly and portable. The height of the sculpture must not exceed 1.5 feet, it should be battery-powered, and the total cost of building it must not exceed ₹3000. The battery should provide sufficient operating time and the sculpture should be lightweight enough to be easily moved.
+
+Design a butterfly-shaped kinetic sculpture that creates an aesthetically appealing and engaging visual experience. The sculpture should be user-friendly, portable, and visually attractive. Its height must not exceed 1.5 feet, it should be battery-powered, and the total cost of building it must not exceed ₹3000. The sculpture should detect the presence of a person using a sensor and automatically flap its wings. It should also illuminate the wings using LED lights and alert the user when the wings are activated. The system should operate reliably while maintaining low battery consumption.
